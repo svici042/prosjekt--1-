@@ -1,0 +1,5 @@
+# Normalize text files.
+* text=auto
+
+# Keep Git hooks compatible with Windows and Linux.
+.githooks/* text eol=lf

@@ -1,0 +1,10 @@
+#!/bin/sh
+
+# Check if Gitleaks is installed.
+if ! command -v gitleaks >/dev/null 2>&1; then
+    echo "Gitleaks is not installed. Commit blocked."
+    exit 1
+fi
+
+# Scan staged changes for secrets.
+gitleaks git --staged --redact || exit 1

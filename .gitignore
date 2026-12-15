@@ -1,0 +1,16 @@
+# Node.js dependencies and npm logs
+node_modules/
+npm-debug.log*
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Vitest reports and artifacts
+.vitest/
+coverage/
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
