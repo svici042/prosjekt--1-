@@ -3,10 +3,11 @@
   "version": "1.0.0",
   "description": "Document any implementations or changes made to the code, if applicable. If you modify existing code, explain what was changed and why the modification was necessary.",
   "main": "./src/server.js",
-  "scripts": {
-    "start": "node ./src/server.js",
-    "test": "vitest run"
-  },
+ "scripts": {
+  "start": "node ./src/server.js",
+  "dev": "node --watch ./src/server.js",
+  "test": "vitest run"
+},
   "keywords": [],
   "author": "svici0426",
   "license": "ISC",
